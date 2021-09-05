@@ -6,7 +6,7 @@ He has shared this with the MIT license, and I have forked it and continued to a
 
 ## So far I have added:
 
-**1. MSSQL VIEWS: ** added code that you can use to replicate your views over into an MSSQL database.
+**1. MSSQL VIEWS:** added code that you can use to replicate your views over into an MSSQL database.
 
 **2. MIGRATION TOOL:** created a Migration/Transformation processor that can copy events from one Cosmos container to another and change names properties. This is helpful if you rename something in your code and you would like all your events to match the new naming conventions.  
 
