@@ -4,8 +4,10 @@ First of all, I want to express a huge thank you to Sander Molenkamp for creatin
 
 He has shared this with the MIT license, and I have forked it and continued to add to it. Please feel free to contribute or fork and do your thing. 
 
-So far I have added:
-**1. MSSQL VIEWS: **added code that you can use to replicate your views over into an MSSQL database.
+## So far I have added:
+
+**1. MSSQL VIEWS: ** added code that you can use to replicate your views over into an MSSQL database.
+
 **2. MIGRATION TOOL:** created a Migration/Transformation processor that can copy events from one Cosmos container to another and change names properties. This is helpful if you rename something in your code and you would like all your events to match the new naming conventions.  
 
 
